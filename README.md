@@ -1,0 +1,5 @@
+# replay-shield
+
+Small **replay defense** helpers for agent/tool APIs: remember recently seen request IDs with a TTL so accidental double-posts do not drain wallets or rotate secrets twice.
+
+Pairs nicely with request signing—this layer focuses on stateful dedupe for demos and guarded prototypes.
