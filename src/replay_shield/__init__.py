@@ -1,3 +1,5 @@
-"""Replay shield package scaffold."""
+﻿"""Replay helpers for request identifiers."""
 
-__all__: list[str] = []
+from .store import ReplayShield
+
+__all__ = ["ReplayShield"]
