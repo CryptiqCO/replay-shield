@@ -7,3 +7,10 @@ Pairs nicely with request signing—this layer focuses on stateful dedupe for de
 ## Signals
 
 Use stable request IDs derived from signaturesâ€”not predictable counters.
+
+## Install
+
+```bash
+pip install -e ".[dev]"
+pytest -q
+```
