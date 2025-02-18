@@ -14,3 +14,7 @@ Use stable request IDs derived from signaturesâ€”not predictable counters.
 pip install -e ".[dev]"
 pytest -q
 ```
+
+## Safety
+
+Pair replay guards with authenticated channelsâ€”this layer only deduplicates identifiers.
