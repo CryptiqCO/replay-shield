@@ -1,4 +1,4 @@
-"""TTL-backed replay detection."""
+﻿"""TTL-backed replay detection."""
 
 from __future__ import annotations
 
@@ -7,7 +7,7 @@ from typing import Callable, Dict
 
 
 class ReplayShield:
-    """Tracks keys with monotonic timestamps for TTL eviction."""
+    """Tracks replay keys with monotonic timestamps for TTL eviction."""
 
     def __init__(self, ttl_seconds: float, *, clock: Callable[[], float] | None = None) -> None:
         if ttl_seconds <= 0:
@@ -35,3 +35,4 @@ class ReplayShield:
         now = self._clock()
         self._purge_expired(now)
         return len(self._seen)
+
