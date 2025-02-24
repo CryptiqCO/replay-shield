@@ -43,3 +43,14 @@ def test_ttl_window_resets_key() -> None:
 def test_rejects_non_positive_ttl() -> None:
     with pytest.raises(ValueError):
         ReplayShield(0.0)
+
+def test_active_keys_counts_live_entries() -> None:
+    clock = {"t": 0.0}
+
+    def fake_clock() -> float:
+        return clock["t"]
+
+    shield = ReplayShield(10.0, clock=fake_clock)
+    assert shield.active_keys() == 0
+    shield.is_replay("session-a")
+    assert shield.active_keys() == 1
