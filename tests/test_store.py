@@ -1,4 +1,4 @@
-"""Tests for ReplayShield."""
+﻿"""Tests for ReplayShield TTL semantics."""
 
 from __future__ import annotations
 
@@ -54,3 +54,4 @@ def test_active_keys_counts_live_entries() -> None:
     assert shield.active_keys() == 0
     shield.is_replay("session-a")
     assert shield.active_keys() == 1
+
